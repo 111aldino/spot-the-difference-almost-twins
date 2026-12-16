@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Almost Twins — A Spot-the-Difference Postcard Hunt</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #171310;
+    overflow: hidden;
+    font-family: Georgia, "Times New Roman", serif;
+  }
+  #stage {
+    position: fixed; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+    background:
+      radial-gradient(1200px 600px at 50% -10%, #3a2c20 0%, #171310 60%);
+  }
+  canvas {
+    display: block;
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: min(100vh, calc(100vw * 9 / 16));
+    box-shadow: 0 24px 70px rgba(0,0,0,.65);
+    cursor: crosshair;
+    touch-action: manipulation;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"
+    aria-label="Almost Twins spot the difference game. Click a difference in either picture, or move the crosshair with arrow keys and press Enter."></canvas>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
